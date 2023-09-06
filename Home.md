@@ -32,12 +32,8 @@ Para atingir esses objetivos, adotaremos a seguinte metodologia de desenvolvimen
 
 ## Cronograma (Agosto - Dezembro)
 
+https://github.com/users/SergioMacedo15/projects/2
 
-- **Agosto**: Análise de Requisitos e Planejamento.
-- **Setembro**: Design e Desenvolvimento do Sistema Web e Mobile.
-- **Outubro**: Integração de Dados e Testes.
-- **Novembro**: Treinamento da Equipe e Ajustes Finais.
-- **Dezembro**: Implantação e Suporte Pós-Implantação.
 
 ## Custos Potenciais
 
