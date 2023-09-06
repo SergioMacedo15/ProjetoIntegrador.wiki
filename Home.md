@@ -42,21 +42,13 @@ O cronograma proposto para o projeto é o seguinte:
 
 ## Custos Potenciais
 
-A tabela a seguir descreve detalhadamente os custos potenciais associados ao projeto:
 
 | Item                            | Descrição                                       |
 |---------------------------------|-------------------------------------------------|
 | Desenvolvimento de Software     | Custo associado ao desenvolvimento do sistema web e mobile, incluindo a criação das funcionalidades especificadas, a programação, a interface do usuário e a integração de dados. |
 | Treinamento da Equipe           | Investimento destinado ao treinamento personalizado da equipe da FF Transportes e dos motoristas para garantir que possam utilizar efetivamente o sistema desenvolvido. |
-| Manutenção Contínua             | Custos relacionados à manutenção contínua do sistemaapós a implantação, incluindo correções de bugs, atualizações de segurança e melhorias de desempenho. |
+| Manutenção Contínua             | Custos relacionados à manutenção contínua do sistema após a implantação, incluindo correções de bugs, atualizações de segurança e melhorias de desempenho. |
 | Infraestrutura de TI            | Investimento em infraestrutura de Tecnologia da Informação (TI), se necessário, para suportar o funcionamento do sistema, incluindo servidores, armazenamento de dados e serviços de hospedagem. |
 | Testes e Garantia de Qualidade  | Recursos destinados a testes rigorosos e garantia de qualidade para assegurar a confiabilidade, segurança e eficácia do sistema em todas as etapas do desenvolvimento. |
 
-Essa tabela fornece uma descrição completa dos custos potenciais associados ao projeto de desenvolvimento do sistema para a FF Transportes. Cada item é explicado detalhadamente para uma melhor compreensão das despesas envolvidas no projeto.
-
-## Conclusão
-
-Esta proposta visa estabelecer uma parceria estratégica entre nossa equipe de desenvolvimento e a FF Transportes para criar um sistema web e mobile personalizado que atenda às necessidades da empresa, aumentando sua eficiência operacional, melhorando a comunicação interna e garantindo a segurança de seus motoristas. Estamos comprometidos em fornecer uma solução sob medida que inclua um layout simplificado e intuitivo para o aplicativo mobile dos motoristas, tornando-o eficiente e fácil de usar.
-
-Ficaremos à disposição para discutir detalhes adicionais e responder a quaisquer dúvidas que possam surgir durante o processo de avaliação. Aguardamos a oportunidade de colaborar neste projeto emocionante e estratégico.
 
