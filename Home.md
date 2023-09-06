@@ -32,7 +32,6 @@ Para atingir esses objetivos, adotaremos a seguinte metodologia de desenvolvimen
 
 ## Cronograma (Agosto - Dezembro)
 
-O cronograma proposto para o projeto é o seguinte:
 
 - **Agosto**: Análise de Requisitos e Planejamento.
 - **Setembro**: Design e Desenvolvimento do Sistema Web e Mobile.
